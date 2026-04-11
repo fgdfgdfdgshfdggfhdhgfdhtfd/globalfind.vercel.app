@@ -24137,9 +24137,8 @@ window.openModal = function(id) {
                 e.preventDefault();
                 e.stopPropagation();
 
-                navigator.clipboard.writeText(url).then(() => {
-                    showCopyPopup(agentName);
-                });
+                // Apre direttamente il link in una nuova scheda
+                window.open(url, '_blank');
             };
 
             btn.style.opacity = "1";
